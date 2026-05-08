@@ -1,0 +1,123 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+/* NAVBAR */
+
+.navbar{
+    background:black !important;
+    padding:15px 0;
+}
+
+.navbar-brand{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.nav-link{
+    color:white !important;
+    margin-left:15px;
+    transition:0.3s;
+}
+
+.nav-link:hover{
+    color:orange !important;
+}
+
+/* HERO */
+
+.hero{
+    height:90vh;
+
+    background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url('../images/banner.jpg');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+}
+
+.hero h1{
+    font-size:70px;
+    font-weight:bold;
+}
+
+.orange{
+    color:orange;
+}
+
+.hero p{
+    color:#ddd;
+    margin-top:20px;
+}
+
+/* PRODUCT */
+
+.card{
+    background:#1c1c1c;
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 30px rgba(255,165,0,0.3);
+}
+
+.card img{
+    height:350px;
+    object-fit:cover;
+}
+
+.btn-warning{
+    font-weight:bold;
+}
+
+/* FOOTER */
+
+footer{
+    background:black;
+    padding:40px;
+    margin-top:100px;
+}
+
+/* ADMIN */
+
+.admin-card{
+    background:#1c1c1c;
+    border-radius:20px;
+    padding:30px;
+}
+
+/* ORDER */
+
+.progress{
+    height:25px;
+    border-radius:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:45px;
+    }
+
+}
